@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>개인정보 처리방침 | DAY1 COMPANY</title>
+  <style>
+    :root {
+      --primary-color: #2563eb;
+      --primary-hover: #1d4ed8;
+      --primary-light: #eff6ff;
+      --primary-border: #bfdbfe;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --bg-gray: #f8fafc;
+      --border-color: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7;
+      color: var(--text-main);
+      background-color: #f1f5f9;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 48px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    /* Header */
+    header {
+      border-bottom: 2px solid var(--primary-color);
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--primary-color);
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+    }
+
+    h1 {
+      font-size: 28px;
+      color: #0f172a;
+      margin-bottom: 12px;
+    }
+
+    .intro-text {
+      font-size: 15px;
+      color: var(--text-muted);
+    }
+
+    /* Index Box */
+    .index-box {
+      background-color: var(--primary-light);
+      border: 1px solid var(--primary-border);
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 40px;
+    }
+
+    .index-title {
+      font-weight: 700;
+      color: var(--primary-color);
+      margin-bottom: 12px;
+      font-size: 15px;
+    }
+
+    .index-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 10px;
+      list-style: none;
+    }
+
+    .index-grid li a {
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+
+    .index-grid li a:hover {
+      color: var(--primary-color);
+      font-weight: 600;
+    }
+
+    /* Content Sections */
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-size: 18px;
+      color: #0f172a;
+      border-left: 4px solid var(--primary-color);
+      padding-left: 12px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+    }
+
+    p {
+      font-size: 14.5px;
+      margin-bottom: 12px;
+      word-break: keep-all;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+      margin-bottom: 16px;
+      font-size: 14.5px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .notice-card {
+      background-color: var(--bg-gray);
+      border-left: 3px solid var(--primary-color);
+      padding: 16px;
+      border-radius: 0 6px 6px 0;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+
+    /* Table Styling */
+    .table-container {
+      overflow-x: auto;
+      margin: 16px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      text-align: left;
+    }
+
+    th {
+      background-color: var(--primary-light);
+      color: var(--primary-color);
+      font-weight: 600;
+      padding: 12px;
+      border: 1px solid var(--border-color);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 12px;
+      border: 1px solid var(--border-color);
+      vertical-align: top;
+    }
+
+    tr:nth-child(even) td {
+      background-color: #fafafa;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-color);
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .company-info {
+      line-height: 1.8;
+    }
+
+    .copyright {
+      margin-top: 12px;
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 24px 16px;
+      }
+      h1 {
+        font-size: 22px;
+      }
+      h2 {
+        font-size: 16px;
+      }
+      .index-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="subtitle">DAY1 COMPANY · 법적 고지</div>
+      <h1>개인정보 처리방침</h1>
+      <p class="intro-text">
+        주식회사 데이원컴퍼니는 이용자의 자유와 권리 보호를 위해 「개인정보 보호법」 및 관계 법령을 준수하여 개인정보를 처리합니다.
+      </p>
+    </header>
+
+    <!-- 목차 -->
+    <nav class="index-box">
+      <div class="index-title">목차</div>
+      <ul class="index-grid">
+        <li><a href="#article1">① 수집항목·목적·보유기간</a></li>
+        <li><a href="#article2">② 만 14세 미만 아동</a></li>
+        <li><a href="#article3">③ 제3자 제공</a></li>
+        <li><a href="#article4">④ 처리 위탁</a></li>
+        <li><a href="#article5">⑤ 국외 이전</a></li>
+        <li><a href="#article6">⑥ 파기 절차·방법</a></li>
+        <li><a href="#article7">⑦ 이용자 권리·의무</a></li>
+        <li><a href="#article8">⑧ 기술적·관리적 보호조치</a></li>
+        <li><a href="#article9">⑨ 쿠키·행태정보</a></li>
+        <li><a href="#article10">⑩ 개인정보보호책임자</a></li>
+        <li><a href="#article11">⑪ 열람청구</a></li>
+        <li><a href="#article12">⑫ 권익침해 구제</a></li>
+      </ul>
+    </nav>
+
+    <!-- 제1조 -->
+    <section id="article1">
+      <h2>제1조 개인정보 수집 항목 / 목적 / 보유기간</h2>
+      <p>주식회사 데이원컴퍼니는 다음의 목적을 위하여 개인정보를 처리합니다. 처리하고 있는 개인정보는 다음의 목적 이외의 용도로는 이용되지 않으며 이용 목적이 변경되는 경우에는 「개인정보 보호법」 제18조에 따라 별도의 동의를 받는 등 필요한 조치를 이행할 예정입니다.</p>
+      <ul>
+        <li>회원 가입의사 확인, 회원제 서비스 제공에 따른 본인 식별·인증, 회원자격 유지·관리, 서비스 부정이용 방지, 각종 고지·통지, 고충처리 목적으로 개인정보를 처리합니다.</li>
+        <li>물품배송, 서비스 제공, 계약서·청구서 발송, 콘텐츠 제공, 맞춤서비스 제공, 본인인증, 연령인증, 요금결제·정산, 채권추심으로 개인정보를 처리합니다.</li>
+        <li>서비스 및 그와 직간접적으로 연관이 있는 부가 서비스를 제공하기 위해 개인정보를 이용합니다.</li>
+        <li>약관 변경, 서비스 장애, 서비스이용내역, 개인정보이용내역 등 서비스 운영을 위한 공지사항을 전달하기 위해 개인정보를 이용합니다.</li>
+        <li>부정가입 및 이용 방지를 위한 본인 식별·인증, 회원자격 유지·관리, 제한적 본인확인제 시행에 따른 본인 확인을 위해 개인정보를 이용합니다. <br><em>(※ 부정가입 및 이용 : 회원탈퇴 후 재가입, 상품구매 후 구매취소 등을 반복적으로 행하는 등 회사가 제공하는 할인쿠폰, 이벤트 혜택 등의 경제상 이익을 불·편법적으로 수취하는 행위, 이용약관 등에서 금지하고 있는 행위, 명의도용 등의 불·편법행위 등을 말합니다.)</em></li>
+        <li>서비스 이용 기록 등을 통해 서비스 이용 환경을 분석하고 서비스 개선 및 이용자의 특성을 고려한 서비스 제공을 위해 개인정보를 이용합니다.</li>
+      </ul>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>수집항목</th>
+              <th>수집목적</th>
+              <th>보유기간</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>(필수) 성명 또는 법인명, 이메일, 휴대폰번호, 비밀번호</td>
+              <td>회원가입 및 관리</td>
+              <td>회원탈퇴 후 30일까지</td>
+            </tr>
+            <tr>
+              <td>(필수) 프로필 정보, 이메일, 전화번호, 공식 카카오톡 채널 추가 상태 및 내역, AUID</td>
+              <td>소셜 로그인</td>
+              <td>회원탈퇴 후 30일까지</td>
+            </tr>
+            <tr>
+              <td>(선택) 소속, 직무</td>
+              <td>수강신청</td>
+              <td>회원탈퇴 후 30일까지 또는 회원 직접 수정/삭제 시까지</td>
+            </tr>
+            <tr>
+              <td>(필수) 배송지 정보 (이름, 주소, 연락처)</td>
+              <td>교재 및 상품 배송</td>
+              <td>회원탈퇴 후 30일까지 또는 회원 직접 수정/삭제 시까지</td>
+            </tr>
+            <tr>
+              <td>(필수) 쿠키, 서비스 이용기록(방문일시, IP, 불량 이용 기록 등), 기기정보(고유기기식별값, OS버전 등)</td>
+              <td>동영상 시청</td>
+              <td>회원탈퇴 후 30일까지</td>
+            </tr>
+            <tr>
+              <td>(필수) 성명, 휴대폰 번호, 이메일, 상담내역 (문의유형에 따라 추가 수집 가능)</td>
+              <td>고객 상담</td>
+              <td>3년 (소비자 불만 또는 분쟁처리에 관한 기록)</td>
+            </tr>
+            <tr>
+              <td>(필수) 결제기록(상품, 금액), 신용카드: 카드사명·카드번호·유효기간·CVC, 실시간계좌이체: 은행명·입금자명, 가상계좌: 은행명·계좌번호, 현금영수증발급: 휴대폰번호, 무통장입금: 거래일시·입금자명, 현장결제: 거래일시·결제자명<br><em>(※ 신용카드 정보, 계좌 정보 등은 PG사를 통해 진행됩니다.)</em></td>
+              <td>상품 구매</td>
+              <td>5년 (계약 또는 청약철회, 대금결제, 재화 등의 공급기록)</td>
+            </tr>
+            <tr>
+              <td>(필수) 이름, 이메일, 휴대폰번호, 소속, 직무, 직급</td>
+              <td>강사 지원</td>
+              <td>1년 (재지원 시 서류 검토용 외)</td>
+            </tr>
+            <tr>
+              <td>(필수) 이름, 이메일, 휴대폰번호</td>
+              <td>강의 출시 알림</td>
+              <td>강의 출시 직후</td>
+            </tr>
+            <tr>
+              <td>(필수) 성명 또는 법인명, 이메일, 연락처</td>
+              <td>이벤트 응모</td>
+              <td>이벤트 종료 후 30일까지 (이벤트별 상이)</td>
+            </tr>
+            <tr>
+              <td>(필수) 배송상품: 이름·연락처·주소 / 쿠폰 또는 포인트: 성명 또는 법인명·이메일</td>
+              <td>이벤트 응모</td>
+              <td>이벤트 종료 후 30일까지 (이벤트별 상이)</td>
+            </tr>
+            <tr>
+              <td>(필수) 성명, 전화번호(휴대폰 포함), 이메일, 생년월일</td>
+              <td>이벤트 응모</td>
+              <td>교육 종료일로부터 5년 (회계서류 보존, 사업·경력증명서 발급)</td>
+            </tr>
+            <tr>
+              <td>(필수) 이름, 이메일, 휴대폰번호, 아이디, 재학증명서, 신분증 사본(뒷자리 마스킹), 관련 서류</td>
+              <td>장학 프로그램 신청</td>
+              <td>장학금 제도별 기간 종료 후 (장학금 이중 지원 방지)</td>
+            </tr>
+            <tr>
+              <td>① 국민내일배움카드 (필수) 이름, 주민등록번호, 전화번호, 카드정보<br>② 고용보험환급 (필수) 이름, 주민등록번호, 회사명, 사업자번호<br><em>*주민등록번호 수집 근거: 고용보험법 시행령 제145조의2</em></td>
+              <td>고용보험/내일배움카드 지원과정 수강신청 시 최초 1회, 고용보험환급/내일배움카드 교육과정 수강정보 등록 및 관련 서류 제출</td>
+              <td>① 국민내일배움카드: 5년<br>② 고용보험환급: 3년</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="notice-card">
+        <strong>보유기간 예외 사항</strong>
+        <p style="margin-top: 8px;">다음의 사유에 해당하는 경우에는 해당 사유 종료 시까지 보관합니다.</p>
+        <ol>
+          <li>관계 법령 위반에 따른 수사·조사 등이 진행 중인 경우 → 해당 수사·조사 종료 시까지</li>
+          <li>홈페이지 이용에 따른 채권·채무관계 잔존 시 → 해당 채권·채무관계 정산 시까지</li>
+          <li>이용자에게 동의를 얻은 경우 → 이용자가 파기를 원하는 시기까지</li>
+          <li>「통신비밀보호법」에 따른 통신사실확인자료 보관: 전기통신일시 등 1년 / 인터넷 로그기록·접속지 추적자료 3개월</li>
+          <li>「전자상거래 등에서의 소비자 보호에 관한 법률」에 따른 표시·광고에 관한 기록: 6개월</li>
+        </ol>
+        <p style="margin-bottom:0;">회원 탈퇴 시 서비스 제공을 위해 수집한 정보는 소비자 불만 및 분쟁 해결 목적으로 탈퇴일로부터 30일 간 보관 후 삭제합니다. 이용자의 동의에 따라 1년 동안 서비스를 이용하지 않은 이용자의 개인정보는 별도로 분리하여 안전하게 보관하고 있습니다.</p>
+      </div>
+    </section>
+
+    <!-- 제2조 -->
+    <section id="article2">
+      <h2>제2조 만 14세 미만 아동의 개인정보 처리에 관한 사항</h2>
+      <p>주식회사 데이원컴퍼니는 만 14세 미만 아동의 개인정보를 처리하지 않으며, 만 14세 미만 아동의 개인정보를 처리할 경우에는 별도 법정대리인의 동의를 얻어 진행합니다.</p>
+    </section>
+
+    <!-- 제3조 -->
+    <section id="article3">
+      <h2>제3조 개인정보의 제3자 제공</h2>
+      <p>주식회사 데이원컴퍼니는 이용자의 개인정보를 원칙적으로 외부에 제공하지 않습니다. 다만 「개인정보보호법」 제17조 및 제18조에 해당하는 경우에만 제3자에게 제공합니다.</p>
+      
+      <div class="notice-card">
+        <strong>훈련생 수강확인 문자발송 서비스(ACS) 안내</strong>
+        <p style="margin-top: 6px;">한국산업인력공단의 모니터링 기능으로, 훈련생에게 SMS를 발송하여 훈련수강 관련 사실관계 확인을 통해 부정수급을 방지하고 훈련품질을 향상하기 위한 서비스입니다. ACS는 통신비밀보호법, 전기통신사업법 등 관련 법령상의 개인정보보호 규정을 준수합니다.<br><em>※ 수집근거: 근로자직업능력 개발법 시행령 제52조의2</em></p>
+      </div>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>제공받는 자</th>
+              <th>제공 목적</th>
+              <th>제공 항목</th>
+              <th>보유 및 이용기간</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>고용노동부, 한국고용정보원, 산업인력공단</td>
+              <td>고용보험 환급 업무 진행 및 직업능력개발훈련 모니터링</td>
+              <td>성명, 주민등록번호, 휴대폰번호, 이메일, 학습관련정보(출석일수, 진도율 등), 접속로그(IP, MAC ADDRESS, HARD DISK SERIAL), 학습정보 운영체제 종류, 브라우저 종류, 스크린 해상도, 기타 속성 값</td>
+              <td>3년</td>
+            </tr>
+            <tr>
+              <td>한국고용정보원, 고용노동부</td>
+              <td>국민내일배움카드 교육과정에 대한 수강정보 등록 및 훈련비용 지원</td>
+              <td>성명, 주민등록번호, 연락처, 이메일, 학습관련정보(출석일수, 진도율 등)</td>
+              <td>5년</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 제4조 -->
+    <section id="article4">
+      <h2>제4조 개인정보 처리의 위탁</h2>
+      <p>① 주식회사 데이원컴퍼니는 원활한 개인정보 업무처리를 위하여 다음과 같이 개인정보 처리업무를 위탁하고 있습니다.</p>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>수탁자</th>
+              <th>위탁업무</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>구글 클라우드 플랫폼</td><td>서버 제공</td></tr>
+            <tr><td>토스페이먼츠</td><td>결제 처리</td></tr>
+            <tr><td>zendesk, (주)트랜스코스모스코리아, NHN Cloud(OC)</td><td>고객 상담</td></tr>
+            <tr><td>카카오, Ncloud(Simple & Easy Notification Service), NHN Cloud(notification)</td><td>알림 발송</td></tr>
+            <tr><td>SK네트웍스 (재위탁사: 한진택배)</td><td>배송</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>② 주식회사 데이원컴퍼니는 위탁계약 체결 시 「개인정보 보호법」 제26조에 따라 위탁업무 수행목적 외 개인정보 처리금지, 기술적·관리적 보호조치, 재위탁 제한, 수탁자에 대한 관리·감독, 손해배상 등 책임에 관한 사항을 계약서 등 문서에 명시하고, 수탁자가 개인정보를 안전하게 처리하는지를 감독하고 있습니다.</p>
+      <p>③ 위탁업무의 내용이나 수탁자가 변경될 경우에는 지체없이 본 개인정보 처리방침을 통하여 공개하도록 하겠습니다.</p>
+    </section>
+
+    <!-- 제5조 -->
+    <section id="article5">
+      <h2>제5조 개인정보의 국외 이전</h2>
+      <p>주식회사 데이원컴퍼니는 원활한 서비스 제공을 위하여 아래와 같이 해외에 위치한 업체에 개인정보 처리를 위탁하고 있습니다.</p>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>항목</th>
+              <th>내용</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>개인정보를 이전받는 자</td><td>Zendesk Inc. (privacy@zendesk.com)</td></tr>
+            <tr><td>이전되는 국가</td><td>일본</td></tr>
+            <tr><td>이전일시 및 방법</td><td>서비스 관련 상담 시 네트워크를 통한 전송</td></tr>
+            <tr><td>이전되는 개인정보 항목</td><td>성명, 휴대폰 번호, 이메일, 상담내역 (문의유형에 따라 추가 수집 가능)</td></tr>
+            <tr><td>이전받는 자의 이용 목적</td><td>고객 상담시스템의 운영 및 관리</td></tr>
+            <tr><td>보유 및 이용 기간</td><td>3년 (소비자 불만 또는 분쟁처리에 관한 기록 보유 방침에 따름)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 제6조 -->
+    <section id="article6">
+      <h2>제6조 개인정보의 파기 절차 및 방법</h2>
+      <p>① 주식회사 데이원컴퍼니는 개인정보 보유기간의 경과, 처리목적 달성 등 개인정보가 불필요하게 되었을 때에는 지체없이 해당 개인정보를 파기합니다.</p>
+      <p>② 이용자로부터 동의받은 개인정보 보유기간이 경과하거나 처리목적이 달성되었음에도 불구하고 다른 법령에 따라 개인정보를 계속 보존하여야 하는 경우에는, 해당 개인정보를 별도의 데이터베이스(DB)로 옮기거나 보관장소를 달리하여 보존합니다.</p>
+      <p>③ 개인정보 파기의 절차 및 방법은 다음과 같습니다.</p>
+      <ul>
+        <li><strong>파기절차:</strong> 파기 사유가 발생한 개인정보를 선정 후 파기합니다.</li>
+        <li><strong>파기방법:</strong> 전자적 파일 형태로 기록·저장된 개인정보는 기록을 재생할 수 없도록 파기하며, 종이 문서에 기록·저장된 개인정보는 파쇄기에 파쇄하여 파기합니다.</li>
+      </ul>
+      <div class="notice-card">
+        <strong>미이용자의 개인정보 파기 등에 관한 조치</strong>
+        <p style="margin-top: 6px;">① 주식회사 데이원컴퍼니는 1년간 서비스를 이용하지 않은 이용자는 휴면계정으로 전환하고, 개인정보를 별도로 분리하여 보관합니다. 분리 보관된 개인정보는 1년간 보관 후 지체없이 파기합니다.<br>
+        ② 휴면전환 30일 전까지 휴면예정 회원에게 별도 분리 보관되는 사실 및 휴면 예정일, 별도 분리 보관하는 개인정보 항목을 이메일, 문자 등 알리고 있습니다.<br>
+        ③ 휴면계정 전환을 원하지 않으시는 경우, 휴면계정 전환 전 서비스 로그인을 하시면 정상적으로 복원됩니다.</p>
+      </div>
+    </section>
+
+    <!-- 제7조 -->
+    <section id="article7">
+      <h2>제7조 이용자와 법정대리인의 권리·의무 및 행사방법</h2>
+      <p>① 이용자는 언제든지 개인정보 열람·정정·삭제·처리정지 요구 등의 권리를 행사할 수 있습니다. <em>(※ 만 14세 미만 아동은 법정대리인이 직접 해야 하며, 만 14세 이상 미성년자는 본인 또는 법정대리인을 통해 권리를 행사할 수 있습니다.)</em></p>
+      <p>② 권리 행사는 「개인정보 보호법」 시행령 제41조 제1항에 따라 서면, 전자우편, 모사전송(FAX) 등을 통하여 하실 수 있으며 지체없이 조치하겠습니다.</p>
+      <p>③ 권리 행사는 대리인을 통하여 하실 수도 있으며, 이 경우 "개인정보 처리 방법에 관한 고시(제2020-7호)" 별지 제11호 서식에 따른 위임장을 제출하여야 합니다.</p>
+      <p>④ 개인정보 열람 및 처리정지 요구는 법 제35조 제4항, 제37조 제2항에 의하여 권리가 제한될 수 있습니다.</p>
+      <p>⑤ 다른 법령에서 그 개인정보가 수집 대상으로 명시되어 있는 경우에는 삭제를 요구할 수 없습니다.</p>
+      <p>⑥ 본인이거나 정당한 대리인인지 여부를 확인 후 조치합니다.</p>
+    </section>
+
+    <!-- 제8조 -->
+    <section id="article8">
+      <h2>제8조 개인정보의 기술적·관리적 보호조치</h2>
+      <p>주식회사 데이원컴퍼니는 개인정보의 안전성 확보를 위해 다음과 같은 조치를 취하고 있습니다.</p>
+      <ul>
+        <li><strong>관리적 조치:</strong> 내부관리계획 수립·시행, 전담조직 운영, 정기적 직원 교육</li>
+        <li><strong>기술적 조치:</strong> 개인정보처리시스템 등의 접근권한 관리, 접근통제시스템 설치, 개인정보의 암호화, 보안프로그램 설치 및 갱신</li>
+        <li><strong>물리적 조치:</strong> 전산실, 자료보관실 등의 접근통제</li>
+      </ul>
+    </section>
+
+    <!-- 제9조 -->
+    <section id="article9">
+      <h2>제9조 개인정보 자동 수집 장치 및 행태정보 처리</h2>
+      <p><strong>쿠키(Cookie) 운영</strong></p>
+      <p>① 이용자에게 개별적인 맞춤서비스를 제공하기 위해 이용 정보를 저장하고 수시로 불러오는 '쿠키(cookie)'를 사용합니다.<br>
+      ② 쿠키는 웹사이트 서버가 이용자의 컴퓨터 브라우저에게 보내는 소량의 정보이며 이용자 PC 하드디스크에 저장되기도 합니다.</p>
+      <ul>
+        <li><strong>사용목적:</strong> 이용 형태, 인기 검색어, 보안접속 여부 등을 파악하여 최적화된 정보 제공</li>
+        <li><strong>설치·운영 및 거부:</strong> 웹브라우저 옵션 설정을 통해 쿠키 저장을 거부할 수 있습니다. (설정 경로: Internet Options / Settings)</li>
+        <li><strong>거부 시 불이익:</strong> 맞춤형 서비스 이용에 어려움이 발생할 수 있습니다.</li>
+      </ul>
+
+      <p style="margin-top:16px;"><strong>행태정보 수집·이용·제공 및 거부</strong></p>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>항목</th>
+              <th>내용</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>수집하는 행태정보 항목</td><td>웹/앱 서비스 방문기록, 검색·클릭 등 사용기록, 광고식별자</td></tr>
+            <tr><td>행태정보 수집 방법</td><td>(1) Google Analytics를 이용한 익명 사용자 정보 수집<br>(2) Insider 개인화 마케팅 솔루션을 이용한 이동 패턴 등 수집</td></tr>
+            <tr><td>행태정보 수집 목적</td><td>상품·서비스 개발 및 통계, 고객분석, 이용자 행태정보 기반 맞춤형 광고 제공</td></tr>
+            <tr><td>보유·이용 기간</td><td>수집일로부터 최대 3년간 보유·이용되며, 이용기간 종료 시 지체 없이 삭제</td></tr>
+            <tr><td>이용자 통제권 행사 방법</td><td>브라우저 설정을 통해 쿠키 및 추적 방지 차단 설정<br>· Microsoft Edge: 설정 > 개인정보, 검색 및 서비스 > 추적방지<br>· Chrome: 설정 > 개인정보 및 보안 > 타사 쿠키 차단<br>· 안드로이드/iOS: 설정 > 개인정보보호 > 광고 추적 제한</td></tr>
+            <tr><td>이용자 피해구제 방법</td><td>관련부서 및 고객문의: 고객센터 (이메일)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 제10조 -->
+    <section id="article10">
+      <h2>제10조 개인정보보호책임자</h2>
+      <p>① 주식회사 데이원컴퍼니는 개인정보 처리에 관한 업무를 총괄해서 책임지고, 이용자의 불만처리 및 피해구제 등을 위하여 아래와 같이 개인정보 보호책임자를 지정하고 있습니다.</p>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th colspan="2">개인정보 보호책임자</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="width: 30%;"><strong>성명</strong></td>
+              <td>이강민</td>
+            </tr>
+            <tr>
+              <td><strong>연락처</strong></td>
+              <td>02-501-9396 / help@fastcampus.co.kr<br><em>※ 개인정보보호 담당부서로 연결됩니다.</em></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>② 이용자는 모든 개인정보보호 관련 문의, 불만처리, 피해구제 등에 관한 사항을 개인정보 보호책임자 및 담당부서로 문의할 수 있으며 지체없이 답변 및 처리해드립니다.</p>
+    </section>
+
+    <!-- 제11조 -->
+    <section id="article11">
+      <h2>제11조 개인정보 열람청구</h2>
+      <p>이용자는 「개인정보 보호법」 제35조에 따른 개인정보의 열람 청구를 아래의 부서에 할 수 있습니다.</p>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th colspan="2">개인정보 열람청구 접수·처리 부서</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td style="width: 30%;"><strong>부서명</strong></td><td>고객센터</td></tr>
+            <tr><td><strong>담당자</strong></td><td>고객센터</td></tr>
+            <tr><td><strong>연락처</strong></td><td>02-501-9396 / tm@day1company.co.kr</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 제12조 -->
+    <section id="article12">
+      <h2>제12조 권익침해 구제방법</h2>
+      <p>이용자는 개인정보침해로 인한 구제를 받기 위하여 아래 기관에 분쟁해결이나 상담 등을 신청할 수 있습니다.</p>
+      <ul>
+        <li><strong>개인정보분쟁조정위원회:</strong> (국번없이) 1833-6972 · <a href="https://www.kopico.go.kr" target="_blank">www.kopico.go.kr</a></li>
+        <li><strong>개인정보침해신고센터:</strong> (국번없이) 118 · <a href="https://privacy.kisa.or.kr" target="_blank">privacy.kisa.or.kr</a></li>
+        <li><strong>대검찰청:</strong> (국번없이) 1301 · <a href="https://www.spo.go.kr" target="_blank">www.spo.go.kr</a></li>
+      </ul>
+      <p style="margin-top: 16px; font-size: 13.5px; color: var(--text-muted);">본 개인정보 처리방침은 법령·정책 또는 보안기술의 변경에 따라 내용의 추가·삭제·수정이 있을 경우 시행 전에 홈페이지를 통해 공지할 예정입니다.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="company-info">
+        <strong>DAY1 COMPANY</strong><br>
+        주식회사 데이원컴퍼니 | 서울 강남구 역삼로15길 9 지하1층<br>
+        02-517-9951 | helpedu@fastcampus.co.kr
+      </div>
+      <div class="copyright">
+        © 2026 DAY1 COMPANY. All rights reserved.
+      </div>
+    </footer>
+  </div>
+
+</body>
+</html>
